@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#182e2b"><meta name="description" content="三分钟街区配送挑战，载得越多，送得越赚。"><title>蛇尾快递 · 街区配送</title><link rel="stylesheet" href="./style.css"><script type="module" src="./app.js"></script></head>
+<body><main class="shell">
+<header><div class="brand"><div class="stamp" aria-hidden="true">⌁</div><div><small>NEIGHBORHOOD POST</small><strong>蛇尾快递</strong></div></div><button class="quiet" id="sound" aria-pressed="true">音效 开</button></header>
+<section class="hud" aria-label="本局数据"><div><small>配送积分</small><strong id="score">0</strong></div><div class="time"><small>当班剩余</small><strong id="timer">3:00</strong></div><div><small>本机纪录</small><strong id="best">0</strong></div></section>
+<section class="board" id="board" aria-label="配送地图，滑动转向">
+<canvas id="map" width="450" height="630" aria-label="街区地图，蓝菱形蓝站，橙方形橙站"></canvas>
+<div class="cover" id="cover"><div class="card">
+<span id="strap">街区快递局 · 第 01 号线路</span>
+<h1 id="title">蛇尾<span>快递</span></h1>
+<p id="description">绕街收货，到对应颜色的站点交付。<br>多攒一件更赚，但尾巴也更难甩开。</p>
+<div class="report" id="report" hidden></div>
+<button id="play" class="primary">开始配送</button><button id="back" class="quiet" hidden>返回首页</button>
+</div></div></section>
+<section class="tray"><div class="tray-title"><b>当前载货</b><span id="cargoCount">0 / 6</span></div><div id="slots" class="slots" aria-label="载货槽"></div></section>
+<p class="notice" id="notice" role="status">同色一起送：第 1 件 10 分，后面每件 15 分。</p>
+<footer><span>地图上滑动转向 <em>· 方向键 / WASD</em></span><button class="quiet" id="pause" hidden>暂停</button></footer>
+</main></body></html>
